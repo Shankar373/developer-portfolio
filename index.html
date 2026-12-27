@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shankar Bandi, early-career full-stack developer in Hyderabad. Software projects, technical experience, and contact information.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Shankar Bandi | Software Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#main" aria-label="Shankar Bandi, home"><span class="monogram" aria-hidden="true">SB</span><span>Shankar<span class="brand-dot">.</span></span></a>
+      <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a class="nav-contact" href="#contact">Contact</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Open to early-career software roles</p>
+        <p class="hello">Hi, I'm</p>
+        <h1 id="hero-title">Bandi Narayana<br><span>Shankar.</span></h1>
+        <p class="hero-role">Full-Stack Developer <span aria-hidden="true">/</span> 2025 IT Graduate</p>
+        <p class="hero-description">I work across web interfaces, REST APIs and databases. My portfolio focuses on practical applications, testable behavior and clear technical documentation.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/Shankar373">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://www.linkedin.com/in/narayana-shankar-bandi-5583a3294/">LinkedIn ↗</a></div>
+      </div>
+      <aside class="profile-panel" aria-label="Career profile">
+        <div class="profile-top"><span class="profile-mark" aria-hidden="true">SB</span><div><p class="label">Developer profile</p><p class="profile-name">Shankar Bandi</p></div></div>
+        <ul class="profile-list"><li><span>Based in</span><strong>Hyderabad, India</strong></li><li><span>Education</span><strong>B.Tech, IT · 2025</strong></li><li><span>Current experience</span><strong>Full-Stack Developer Intern</strong></li><li><span>Interested in</span><strong>Backend &amp; full-stack engineering</strong></li></ul>
+        <div class="profile-footer"><span class="small-dot" aria-hidden="true"></span> Available to discuss junior and associate opportunities</div>
+      </aside>
+    </section>
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="kicker">01 / Portfolio</p><h2 id="projects-title">Selected software projects</h2></div><p>Four projects with documented setup and tested functionality. Explore each repository to see the architecture, behavior and limitations.</p></div>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-top"><span class="project-icon teal" aria-hidden="true">A</span><span class="badge live">Live site available</span></div><p class="project-type">AI-assisted web application</p><h3>AdFit AI</h3><p class="project-description">Compares ad copy or imagery with a permitted landing page and produces an alignment report, improvement suggestions and test ideas.</p><ul class="tech-tags" aria-label="Technologies"><li>Next.js</li><li>TypeScript</li><li>Groq API</li><li>Prisma</li><li>PostgreSQL</li></ul><div class="evidence"><strong>Verified in development</strong><p>14 automated regression tests, production build, desktop and mobile browser checks. Includes guest-session isolation and a labelled offline demo.</p><p class="caveat">No conversion-lift claims. Current live inference has not been re-tested.</p></div><div class="project-links"><a href="https://adfit-ai.vercel.app" class="project-link" aria-label="Open AdFit AI live site">Live site ↗</a><a href="https://github.com/Shankar373/adfit-ai" class="project-link" aria-label="View AdFit AI source code">Source ↗</a></div></article>
+          <article class="project-card"><div class="project-top"><span class="project-icon green" aria-hidden="true">S</span><span class="badge">Local demo</span></div><p class="project-type">Full-stack · REST API</p><h3>Sweety</h3><p class="project-description">A glucose-reading tracker with login, CRUD operations, date filters and daily or monthly summaries for personal review.</p><ul class="tech-tags" aria-label="Technologies"><li>React</li><li>Express</li><li>Node.js</li><li>PostgreSQL</li><li>JWT</li></ul><div class="evidence"><strong>Verified with a real database</strong><p>8 automated tests, production frontend build and browser/API checks using PostgreSQL, including input validation and account isolation.</p><p class="caveat">A learning demo, not a clinical tool or medical recommendation system.</p></div><div class="project-links"><a href="https://github.com/Shankar373/sweety-blood-glucose-tracker" class="project-link" aria-label="View Sweety source code">Source &amp; setup ↗</a></div></article>
+          <article class="project-card"><div class="project-top"><span class="project-icon violet" aria-hidden="true">C</span><span class="badge">Local demo</span></div><p class="project-type">Python backend · Frontend</p><h3>CareerTrack Local</h3><p class="project-description">A single-user tracker for organizing job applications, filtering records and viewing application status summaries.</p><ul class="tech-tags" aria-label="Technologies"><li>React</li><li>FastAPI</li><li>SQLite</li><li>Pydantic</li><li>Docker config</li></ul><div class="evidence"><strong>Verified end to end</strong><p>8 backend tests, frontend build and actual browser CRUD checks with synthetic records, including duplicates and persistence.</p><p class="caveat">Runs locally; does not scrape or submit job applications.</p></div><div class="project-links"><a href="https://github.com/Shankar373/careertrack-local" class="project-link" aria-label="View CareerTrack Local source code">Source &amp; setup ↗</a></div></article>
+          <article class="project-card"><div class="project-top"><span class="project-icon amber" aria-hidden="true">J</span><span class="badge">Local API demo</span></div><p class="project-type">Java · REST API</p><h3>Employee Management API</h3><p class="project-description">A small employee directory API with structured validation, decimal salary handling, predictable HTTP responses and database access through JPA.</p><ul class="tech-tags" aria-label="Technologies"><li>Java 17</li><li>Spring Boot</li><li>JPA</li><li>H2</li><li>Maven</li></ul><div class="evidence"><strong>Verified executable build</strong><p>4 HTTP integration tests passed; built JAR started successfully and completed CRUD and validation checks against H2.</p><p class="caveat">Optional MySQL profile is not runtime-tested; localhost only.</p></div><div class="project-links"><a href="https://github.com/Shankar373/employee-management-system" class="project-link" aria-label="View Employee Management API source code">Source &amp; setup ↗</a></div></article>
+        </div>
+        <p class="honesty-note">Portfolio applications include AI-assisted implementation and testing. I am building the ability to explain, review and maintain them. Verification describes observed demo behavior, not independent authorship or production client results.</p>
+      </div>
+    </section>
+    <section class="section container" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading"><div><p class="kicker">02 / Technical toolkit</p><h2 id="skills-title">Skills across the stack</h2></div><p>Technologies used in coursework, internships and portfolio projects. I continue to strengthen my fundamentals through hands-on practice.</p></div>
+      <div class="skills-grid"><article class="skill-card"><h3>Frontend</h3><p>HTML · CSS · JavaScript · React · Next.js · TypeScript</p></article><article class="skill-card"><h3>Backend</h3><p>Python · FastAPI · Node.js · Express · Java · Spring Boot</p></article><article class="skill-card"><h3>Data</h3><p>SQL · PostgreSQL · SQLite · MongoDB · Pandas</p></article><article class="skill-card"><h3>Engineering</h3><p>Git · GitHub · Docker · Maven · REST · Validation · Automated testing</p></article></div>
+    </section>
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title"><div class="container"><div class="section-heading"><div><p class="kicker">03 / Background</p><h2 id="experience-title">Experience &amp; education</h2></div><p>Early-career experience with software development, data analysis and applied machine learning.</p></div><div class="background-grid">
+      <div class="timeline"><h3>Experience</h3><article class="timeline-item"><p class="timeline-date">Jul 2026 – present</p><h4>Full-Stack Developer Intern</h4><p class="org">SystemaOps</p><p>Contributed to React and FastAPI workflows for an internal legacy-modernization project, including source-file ingestion and validation checks. Employer source code is not shared here.</p></article><article class="timeline-item"><p class="timeline-date">Dec 2025 – Mar 2026</p><h4>Data Analyst Intern</h4><p class="org">AiVariant</p><p>Worked with data cleaning, exploratory analysis, dashboards and validation.</p></article><article class="timeline-item"><p class="timeline-date">Apr – Jun 2024</p><h4>Full-Stack Intern</h4><p class="org">Black Bucks Pvt. Ltd.</p><p>Worked with Django web-application modules during the internship.</p></article><article class="timeline-item"><p class="timeline-date">Jul – Aug 2023</p><h4>AI/ML Intern</h4><p class="org">Henotic Technology</p><p>Explored supervised machine-learning models for employee-promotion prediction.</p></article></div>
+      <div class="timeline"><h3>Education</h3><article class="timeline-item"><p class="timeline-date">2022 – 2025</p><h4>B.Tech · Information Technology</h4><p class="org">SRKR Engineering College</p><p>CGPA: 7.82 / 10</p></article><article class="timeline-item"><p class="timeline-date">2019 – 2022</p><h4>Diploma · Computer Engineering</h4><p class="org">Swarnandhra College of Engineering and Technology</p><p>76.95%</p></article></div>
+    </div></div></section>
+    <section class="section container" id="contact" aria-labelledby="contact-title"><div class="contact-panel"><div><p class="kicker">04 / Contact</p><h2 id="contact-title">Let's talk software.</h2><p>I'm interested in early-career opportunities in full-stack development, backend engineering and related technical roles. I welcome conversations about projects and technical interviews.</p></div><div class="contact-links"><a class="button primary" href="mailto:bandishankar373@gmail.com">Email Shankar ↗</a><a class="button secondary" href="https://www.linkedin.com/in/narayana-shankar-bandi-5583a3294/">LinkedIn ↗</a><a class="button secondary" href="https://github.com/Shankar373">GitHub ↗</a></div></div></section>
+  </main>
+  <footer><div class="container footer-inner"><span>© 2026 Shankar Bandi</span><span>Software developer portfolio · Hyderabad, India</span><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>
