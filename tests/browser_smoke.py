@@ -16,6 +16,10 @@ try:
             errors=[];page.on('pageerror',lambda ex: errors.append(str(ex)))
             response=page.goto(url);assert response.status==200
             assert page.locator('h1').count()==1 and page.locator('.project-card').count()==4
+            photo=page.get_by_role('img',name='Shankar Bandi',exact=True)
+            assert photo.count()==1 and photo.is_visible()
+            assert photo.evaluate('(img) => img.complete && img.naturalWidth === 960 && img.naturalHeight === 1041 && Math.abs(img.width/img.height - 960/1041)<0.02')
+            assert page.locator('#projects-title').inner_text() == 'Projects'
             assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth'), f'Horizontal overflow at {width}'
             page.get_by_role('link',name='Projects',exact=True).click();assert page.evaluate('location.hash')=='#projects'
             page.get_by_role('navigation').get_by_role('link',name='Contact',exact=True).click(); assert page.evaluate('location.hash')=='#contact'
